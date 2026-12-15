@@ -1,12 +1,268 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>はじめてのホームページ</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- TODO: 氏名・説明文を自分のものに書き換える（検索結果や SNS のリンクカードに出る） -->
+  <title>氏名 | Your Name</title>
+  <meta name="description" content="氏名（Your Name）のポートフォリオ。〇〇大学で〇〇を学びながら、〇〇に取り組んでいます。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="氏名 | Your Name">
+  <meta property="og:description" content="〇〇の研究と、〇〇の制作。">
+  <meta property="og:url" content="https://chihiro1241.github.io/">
+  <!-- TODO: 共有用の画像（1200×630 推奨）を用意したら有効にする
+  <meta property="og:image" content="https://chihiro1241.github.io/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  -->
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <h1>こんにちは！</h1>
-  <p>GitHub Pagesで公開したホームページです。</p>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- ========== ヘッダー ========== -->
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Your Name</a>
+      <!-- セクションを増減したら、ここのリンクも合わせる -->
+      <nav class="site-nav" aria-label="メイン">
+        <a href="#works">制作物</a>
+        <a href="#research">研究</a>
+        <a href="#publications">論文・発表</a>
+        <a href="#about">経歴</a>
+        <a href="#skills">スキル</a>
+        <a href="#hobbies">趣味</a>
+        <a href="#contact">連絡先</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+
+      <!-- ========== 自己紹介 ========== -->
+      <section class="hero" aria-label="プロフィール">
+        <div>
+          <p class="label">Field A / Field B</p>
+          <h1>氏名</h1>
+          <p class="name-en">Your Name</p>
+          <p class="affiliation">〇〇大学 〇〇学部 〇〇学科 〇年</p>
+          <p class="lead">ここに自己紹介を2〜3文で書く。何を学び、何に取り組んでいて、何を大切にしているか。採用担当者が最初に読む場所なので、結論から簡潔に。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#works">制作物を見る <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="https://github.com/Chihiro1241" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="tags" aria-label="キーワード">
+            <li>キーワード1</li>
+            <li>キーワード2</li>
+            <li>キーワード3</li>
+            <li>キーワード4</li>
+            <li>キーワード5</li>
+          </ul>
+        </div>
+
+        <!-- TODO: 写真を assets/img/ に置いたら、下の div を消してこの img に差し替える
+        <img class="avatar" src="assets/img/avatar.jpg" width="176" height="176" alt="氏名のプロフィール写真">
+        -->
+        <div class="avatar placeholder" aria-hidden="true">PHOTO</div>
+      </section>
+
+      <!-- ========== 01 制作物 ========== -->
+      <section class="section" id="works">
+        <div class="section-head">
+          <p class="label"><b>01</b>Works</p>
+          <h2>制作物</h2>
+        </div>
+
+        <div class="card-grid">
+          <!-- カード1枚 = 制作物1つ。この <a>…</a> を複製して増やす -->
+          <a class="card" href="works/sample/index.html">
+            <!-- TODO: 画像を入れるときは、下の div を
+                 <div class="card-visual"><img src="assets/img/works/xxx.jpg" width="1280" height="720" alt=""></div>
+                 に差し替える -->
+            <div class="card-visual placeholder" aria-hidden="true">IMAGE 16:9</div>
+            <div class="card-body">
+              <p class="label"><b>01</b>Web App / 使用言語</p>
+              <h3>制作物の名前</h3>
+              <p>何を、誰のために作ったのかを1〜2文で。課題と解決方法が伝わるように書く。</p>
+              <p class="status">公開状況・利用実績など（例：デモ公開中）</p>
+              <ul class="tags"><li>技術1</li><li>技術2</li><li>技術3</li></ul>
+              <span class="more">詳細を見る →</span>
+            </div>
+          </a>
+
+          <a class="card" href="works/sample/index.html">
+            <div class="card-visual placeholder" aria-hidden="true">IMAGE 16:9</div>
+            <div class="card-body">
+              <p class="label"><b>02</b>Mobile App / 使用言語</p>
+              <h3>制作物の名前</h3>
+              <p>何を、誰のために作ったのかを1〜2文で。課題と解決方法が伝わるように書く。</p>
+              <p class="status">公開状況・利用実績など</p>
+              <ul class="tags"><li>技術1</li><li>技術2</li></ul>
+              <span class="more">詳細を見る →</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- ========== 02 研究 ========== -->
+      <section class="section" id="research">
+        <div class="section-head">
+          <p class="label"><b>02</b>Research</p>
+          <h2>研究</h2>
+        </div>
+
+        <h3 class="research-title">研究テーマのタイトル</h3>
+        <p class="research-en">English Title of the Research Theme</p>
+        <div class="research-summary">
+          <p>研究の背景と目的を、専門外の人にも分かる言葉で2〜3文で書く。何が課題で、なぜそれが重要なのか。</p>
+          <p>どのような手法で取り組み、どんな結果が得られたのかを続けて書く。</p>
+        </div>
+        <dl class="meta">
+          <div><dt class="label">発表</dt><dd>学会名・発表会名</dd></div>
+          <div><dt class="label">分野</dt><dd>研究分野</dd></div>
+        </dl>
+
+        <!-- TODO: 研究の概要図やスライドを入れる。
+             <img src="assets/img/research/overview.jpg" width="1600" height="900" alt="図の内容を文章で説明する"> -->
+        <figure class="research-figure">
+          <div class="placeholder ratio-16x9" aria-hidden="true">FIGURE 16:9</div>
+          <figcaption>図の説明（キャプション）</figcaption>
+        </figure>
+
+        <!-- 研究の詳細ページを作る場合は works/sample/ を複製して使う -->
+        <p class="section-more"><a class="text-link" href="works/sample/index.html">研究の詳細を見る →</a></p>
+      </section>
+
+      <!-- ========== 03 論文・発表 ========== -->
+      <!-- 該当が無ければ、このセクションとヘッダーのリンクを丸ごと消してよい -->
+      <section class="section" id="publications">
+        <div class="section-head">
+          <p class="label"><b>03</b>Publications</p>
+          <h2>論文・発表</h2>
+        </div>
+
+        <ol class="entries">
+          <li>
+            <time datetime="2026">2026</time>
+            <div>
+              <div class="entry-title">論文・発表のタイトル</div>
+              <div class="entry-sub"><span class="me">Your Name</span>, Coauthor A, Coauthor B</div>
+              <div class="entry-sub">学会名（査読付き国際会議 など）</div>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-06">2026.06</time>
+            <div>
+              <div class="entry-title">論文・発表のタイトル</div>
+              <div class="entry-sub">発表会名（ポスター発表 など）</div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ========== 04 経歴 ========== -->
+      <section class="section" id="about">
+        <div class="section-head">
+          <p class="label"><b>04</b>About</p>
+          <h2>経歴</h2>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <h3 class="label">Profile</h3>
+            <p>これまで学んできたこと、取り組んできたことを書く。研究・制作・課外活動などを通じて、どんな経験をしたのか。</p>
+            <p>その経験を今後どう活かしたいのか、どんな仕事を目指しているのかを続ける。</p>
+            <ul class="strengths">
+              <li><b>強み1</b><span>それを裏付ける具体的な事実・実績を一文で</span></li>
+              <li><b>強み2</b><span>それを裏付ける具体的な事実・実績を一文で</span></li>
+              <li><b>強み3</b><span>それを裏付ける具体的な事実・実績を一文で</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="label">Education</h3>
+            <ol class="entries">
+              <li><time datetime="2023-04">2023.04</time><div>〇〇大学 〇〇学部 〇〇学科 入学</div></li>
+              <li><time datetime="2027-03">2027.03</time><div>〇〇大学 〇〇学部 〇〇学科 卒業</div></li>
+              <li class="upcoming"><time datetime="2029-03">2029.03</time><div>〇〇大学大学院 〇〇研究科 修士課程 修了見込み</div></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 05 スキル ========== -->
+      <section class="section" id="skills">
+        <div class="section-head">
+          <p class="label"><b>05</b>Skills</p>
+          <h2>スキル</h2>
+        </div>
+
+        <!-- 1行 = 1カテゴリ。<small> には用途や経験年数などの補足を書ける -->
+        <div class="spec">
+          <div>
+            <h3>Programming</h3>
+            <ul><li>言語1<small>用途・経験</small></li><li>言語2</li></ul>
+          </div>
+          <div>
+            <h3>Frameworks / Libraries</h3>
+            <ul><li>ライブラリ1</li><li>ライブラリ2</li><li>ライブラリ3</li></ul>
+          </div>
+          <div>
+            <h3>Tools</h3>
+            <ul><li>Git / GitHub</li><li>ツール2</li></ul>
+          </div>
+          <div>
+            <h3>Languages</h3>
+            <ul><li>日本語<small>母語</small></li><li>英語<small>資格・スコアなど</small></li></ul>
+          </div>
+        </div>
+        <p class="note">実際に使用した経験のある技術のみを掲載しています。</p>
+      </section>
+
+      <!-- ========== 06 趣味 ========== -->
+      <section class="section" id="hobbies">
+        <div class="section-head">
+          <p class="label"><b>06</b>Hobbies</p>
+          <h2>趣味</h2>
+        </div>
+
+        <ul class="hobby-grid">
+          <li><h3>趣味1</h3><p>どんなところが好きか、続けている期間などを一言で。</p></li>
+          <li><h3>趣味2</h3><p>どんなところが好きか、続けている期間などを一言で。</p></li>
+          <li><h3>趣味3</h3><p>どんなところが好きか、続けている期間などを一言で。</p></li>
+        </ul>
+      </section>
+
+      <!-- ========== 07 連絡先 ========== -->
+      <section class="section" id="contact">
+        <div class="section-head">
+          <p class="label"><b>07</b>Contact</p>
+          <h2>連絡先</h2>
+        </div>
+
+        <p class="sub">ご連絡は下記までお願いします。</p>
+        <ul class="contact-list">
+          <li><a href="https://github.com/Chihiro1241" target="_blank" rel="noopener"><span><span class="label">GitHub</span>github.com/Chihiro1241</span><span aria-hidden="true">↗</span></a></li>
+          <!-- TODO: 公開してよいメールアドレスが決まったら有効にする（公開リポジトリなので全世界から見える）
+          <li><a href="mailto:you@example.com"><span><span class="label">Email</span>you@example.com</span><span aria-hidden="true">↗</span></a></li>
+          -->
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ========== フッター ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Your Name</span>
+      <a href="https://github.com/Chihiro1241" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </footer>
 </body>
 </html>

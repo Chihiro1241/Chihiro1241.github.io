@@ -384,6 +384,16 @@ main { padding-bottom: 112px; }
 }
 
 /* 6-3. 研究 */
+.research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+.research-topic { display: flex; flex-direction: column; }
+.research-topic .meta { margin-bottom: 28px; }
+.research-topic .research-figure { margin-top: auto; }
+
+@media (max-width: 760px) {
+  .research-grid { grid-template-columns: 1fr; }
+  .research-topic + .research-topic { padding-top: 40px; border-top: 1px solid var(--border); }
+}
+
 .research-title { font-size: 1.375rem; line-height: 1.55; }
 .research-en { margin: 6px 0 0; font-size: 0.9375rem; font-style: italic; color: var(--text-sub); }
 .research-summary { margin-top: 20px; }

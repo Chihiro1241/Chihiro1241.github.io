@@ -425,7 +425,7 @@ main { padding-bottom: 112px; }
 
 /* 6-5. 趣味 */
 .hobby-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
-.hobby-grid li { padding: 20px 22px 22px; border: 1px solid var(--border); border-radius: var(--radius); }
+.hobby-grid li { display: flex; flex-direction: column; padding: 20px 22px 22px; border: 1px solid var(--border); border-radius: var(--radius); }
 .hobby-grid h3 { font-size: 1rem; margin-bottom: 6px; }
 .hobby-grid p { font-size: 0.875rem; line-height: 1.75; color: var(--text-sub); }
 
@@ -438,24 +438,26 @@ main { padding-bottom: 112px; }
 .darts-summary time { display: inline-block; }
 .darts-summary strong { color: var(--text); white-space: nowrap; }
 
-.darts-stats {
+.hobby-stats {
+  margin-top: auto;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(max-content, 1fr));
   gap: 4px;
   text-align: center;
   padding-top: 10px;
   border-top: 1px solid var(--border);
   font-size: 0.875rem;
 }
-.darts-stats dt { color: var(--text-sub); }
-.darts-stats dd { font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.hobby-stats dt { color: var(--text-sub); }
+.hobby-stats dd { font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 
 @media (max-width: 760px) {
   .hobby-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 400px) {
-  .hobby-grid .darts-summary, .darts-stats { font-size: 0.75rem; }
+  .hobby-grid .darts-summary, .hobby-stats { font-size: 0.75rem; }
+  .hobby-stats dd { font-size: 0.875rem; }
 }
 
 /* 6-6. 連絡先 */

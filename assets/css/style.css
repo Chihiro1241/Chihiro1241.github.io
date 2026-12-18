@@ -388,6 +388,7 @@ main { padding-bottom: 112px; }
 .research-topic { display: flex; flex-direction: column; }
 .research-topic .meta { margin-bottom: 28px; }
 .research-topic .research-figure { margin-top: auto; }
+.research-topic .research-figure + .research-figure { margin-top: 28px; }
 
 @media (max-width: 760px) {
   .research-grid { grid-template-columns: 1fr; }
